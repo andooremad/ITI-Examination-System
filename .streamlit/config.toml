@@ -1,0 +1,45 @@
+[theme]
+font = "sans serif"
+baseRadius = "0.75rem"
+buttonRadius = "full"
+showWidgetBorder = true
+showSidebarBorder = true
+headingFontWeights = [700, 700, 600, 600, 600, 500]
+
+[theme.light]
+primaryColor = "#9E1B1B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F2F2"
+textColor = "#1B1B1E"
+borderColor = "#E2DADA"
+dataframeBorderColor = "#E2DADA"
+dataframeHeaderBackgroundColor = "#F2ECEC"
+dataframeHeaderTextColor = "#1B1B1E"
+chartCategoricalColors = ["#9E1B1B", "#C84B31", "#5C677D", "#2E7D5B", "#B07D2B"]
+
+[theme.light.sidebar]
+backgroundColor = "#F7F4F4"
+secondaryBackgroundColor = "#ECE6E6"
+textColor = "#1B1B1E"
+borderColor = "#E2DADA"
+
+[theme.dark]
+primaryColor = "#C92A2A"
+backgroundColor = "#0E0E11"
+secondaryBackgroundColor = "#17171C"
+textColor = "#F1F0F2"
+borderColor = "#2E2A2E"
+dataframeBorderColor = "#2E2A2E"
+dataframeHeaderBackgroundColor = "#1F1D22"
+dataframeHeaderTextColor = "#F1F0F2"
+chartCategoricalColors = ["#D63B3B", "#E06D53", "#8FA3BF", "#43A87C", "#D9A441"]
+
+[theme.dark.sidebar]
+backgroundColor = "#131317"
+secondaryBackgroundColor = "#1E1D23"
+textColor = "#F1F0F2"
+borderColor = "#2E2A2E"
+
+[client]
+showSidebarNavigation = true
+toolbarMode = "minimal"

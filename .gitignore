@@ -1,0 +1,7 @@
+.env
+initial_passwords.csv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
